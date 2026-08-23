@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio | Digital Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="glass container">
+        <div class="logo">
+            <span class="accent-text">Portfolio</span>.
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#activities">Activities</a></li>
+            </ul>
+        </nav>
+        <div class="theme-toggle" id="theme-toggle">
+            <i class="fas fa-moon"></i>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="container">
+                <div class="hero-content animate-fade">
+                    <h1>Hi, I'm <span class="accent-text">Lahiruni</span></h1>
+                    <p id="hero-description">
+                       I am a computing undergraduate at SLIIT passionate about software engineering, web development, and machine learning. Currently looking for Software Engineer Intern opportunities where I can apply my technical skills to real-world challenges and continuously grow.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn">View Projects</a>
+                        <a href="mailto:lahiruniliyanage74@gmail.com?subject=Inquiry%3A%20CV%20Request%20from%20Portfolio&amp;body=Hi%20Lahiruni%2C%20I%20visited%20your%20portfolio%20and%20would%20love%20to%20see%20your%20CV.%20Please%20send%20it%20over%20when%20you%20have%20a%20moment!" class="btn btn-secondary">Request CV via Email</a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/lahiruni-liyanage-8a06292b1" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Lahiruni22724" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-image animate-fade">
+                    <div class="image-wrapper">
+                        <div class="outline-frame"></div>
+                        <img id="profile-pic" src="profile.jpeg" alt="Lahiruni">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section id="certificates" class="container">
+            <h2 class="section-title">Certificates <span class="accent-text">Timeline</span></h2>
+            <div class="timeline" id="experience-timeline">
+            </div>
+        </section>
+
+        <section id="skills" class="container glass">
+            <h2 class="section-title">Tech <span class="accent-text">Stack</span></h2>
+            <div class="skills-grid" id="skills-grid">
+            </div>
+        </section>
+
+        <section id="projects" class="container">
+            <h2 class="section-title">Featured <span class="accent-text">Projects</span></h2>
+            <div class="projects-grid" id="projects-grid">
+            </div>
+        </section>
+
+        <section id="activities" class="container">
+            <h2 class="section-title">Extracurricular <span class="accent-text">Activities</span></h2>
+            <div class="activities-grid">
+                <div class="activity-card">
+                    <h3>University Life</h3>
+                    <ul class="activity-list">
+                        <li>
+                            <span class="activity-role">Leo Club of SLIIT | Member</span>
+                            <span class="activity-date">2024 – Present</span>
+                            <p class="activity-note">Engaging in student-led community service and event collaboration.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="activity-card">
+                    <h3>School Leadership & Societies</h3>
+                    <p class="activity-subtitle">Rippon Girls College</p>
+                    <ul class="activity-list">
+                        <li>
+                            <span class="activity-role">Chess Team member</span>
+                            <span class="activity-date">2019 – 2022</span>
+                            <p class="activity-note">Led teams in tournaments.</p>
+                        </li>
+
+                        <li>
+                            <span class="activity-role">Science Society Member</span>
+                            <span class="activity-date">2021 – 2023</span>
+                        </li>
+                        <li>
+                            <span class="activity-role">swimming Team Member</span>
+                            <span class="activity-date">2013 – 2016</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="activity-card">
+                    <h3>Fashion, Modeling & Personality Development</h3>
+                    <ul class="activity-list">
+                        <li>
+                            <span class="activity-role">Top Models by Thrikala Dharani</span>
+                            <span class="activity-date">2025 – 2026</span>
+                            <ul class="activity-sublist">
+                                <li>Top Models Basic and Personality Development Course</li>
+                                <li>Advanced International Modeling Diploma</li>
+                            </ul>
+                        </li>
+                        
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-section">
+        <div class="container footer-content">
+            <div class="footer-main">
+                <h2 class="footer-heading">Get in <span class="accent-text">Touch</span></h2>
+                <div class="contact-links">
+                    <a href="mailto:minaramunasinghe28@gmail.com" class="contact-link">
+                        <i class="fas fa-envelope"></i>
+                        lahiruniliyanage74@gmail.com
+                    </a>
+                    <a href="tel:+94769129939" class="contact-link">
+                        <i class="fas fa-phone"></i>
+                        +94 71 164 3437
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lahiruni. Built with <span style="color: #ff4d6d;">&hearts;</span> and Vanilla JS.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="project-modal" class="modal">
+        <div class="modal-content glass">
+            <span class="close-modal">&times;</span>
+            <div id="modal-body">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
